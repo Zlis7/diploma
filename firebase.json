@@ -1,0 +1,29 @@
+{
+  "hosting": {
+    "public": ".output/public",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ],
+    "errorPages": {
+      "404": "/404.html"
+    },
+
+    "database": {
+      "rules": "database.rules.json"
+    }
+  },
+  "auth": {
+    "providers": {
+      "anonymous": true,
+      "emailPassword": true,
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "Patent",
+        "supportEmail": "support@undefined.firebaseapp.com"
+      }
+    }
+  }
+}
