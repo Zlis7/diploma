@@ -40,6 +40,8 @@ jobs:
 
       - name: Generate static site
         run: npm run generate
+        env:
+            NUXT_APP_BASE_URL: /${{ github.event.repository.name }}/
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

@@ -24,7 +24,7 @@ export default defineNuxtConfig({
     },
   },
   app: {
-    baseURL: '/',
+    baseURL: process.env.NUXT_APP_BASE_URL || '/',
   },
   eslint: { config: { standalone: false } },
   unocss: { nuxtLayers: true },
